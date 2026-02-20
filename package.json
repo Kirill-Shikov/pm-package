@@ -1,0 +1,31 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "\"Browser based game\"",
+  "keywords": [
+    "game"
+  ],
+  "homepage": "https://github.com/Kirill-Shikov/pm-package#readme",
+  "bugs": {
+    "url": "https://github.com/Kirill-Shikov/pm-package/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kirill-Shikov/pm-package.git"
+  },
+  "license": "ISC",
+  "author": "Kshikov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "package name": "defender-game",
+    "version": "^1.0.0",
+    "description": "Browser based game",
+    "entry point": "index.js",
+    "global": "^4.4.0"
+  },
+  "devDependencies": {}
+}
